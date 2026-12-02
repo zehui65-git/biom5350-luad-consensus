@@ -1,0 +1,2 @@
+n_genes,n_samples,n_values,n_missing,n_nonfinite,n_negative,n_noninteger,n_above_R_integer_limit,n_zero,minimum,maximum
+60591,246,14905386,0,0,0,0,0,7798240,0,7220292
