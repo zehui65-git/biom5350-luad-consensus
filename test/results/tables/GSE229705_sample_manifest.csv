@@ -1,0 +1,247 @@
+geo_accession,sample_title,patient_id,tissue_characteristic,source_name_ch1,tissue_label,source_name_label,tissue_source_agree
+GSM7173464,NYU1019-N (RNA-seq),NYU1019,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173465,NYU1019-T (RNA-seq),NYU1019,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173466,NYU1027-N (RNA-seq),NYU1027,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173467,NYU1027-T (RNA-seq),NYU1027,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173468,NYU1037-N (RNA-seq),NYU1037,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173469,NYU1037-T (RNA-seq),NYU1037,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173470,NYU1057-N (RNA-seq),NYU1057,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173471,NYU1057-T (RNA-seq),NYU1057,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173472,NYU1079-N (RNA-seq),NYU1079,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173473,NYU1079-T (RNA-seq),NYU1079,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173474,NYU1124-N (RNA-seq),NYU1124,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173475,NYU1124-T (RNA-seq),NYU1124,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173476,NYU113-N (RNA-seq),NYU113,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173477,NYU113-T (RNA-seq),NYU113,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173478,NYU1141-N (RNA-seq),NYU1141,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173479,NYU1141-T (RNA-seq),NYU1141,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173480,NYU1196-N (RNA-seq),NYU1196,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173481,NYU1196-T (RNA-seq),NYU1196,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173482,NYU1205-N (RNA-seq),NYU1205,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173483,NYU1205-T (RNA-seq),NYU1205,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173484,NYU1206-N (RNA-seq),NYU1206,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173485,NYU1206-T (RNA-seq),NYU1206,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173486,NYU1210-N (RNA-seq),NYU1210,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173487,NYU1210-T (RNA-seq),NYU1210,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173488,NYU1213-N (RNA-seq),NYU1213,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173489,NYU1213-T (RNA-seq),NYU1213,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173490,NYU1222-N (RNA-seq),NYU1222,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173491,NYU1222-T (RNA-seq),NYU1222,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173492,NYU1261-N (RNA-seq),NYU1261,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173493,NYU1261-T (RNA-seq),NYU1261,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173494,NYU1280-N (RNA-seq),NYU1280,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173495,NYU1280-T (RNA-seq),NYU1280,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173496,NYU1284-N (RNA-seq),NYU1284,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173497,NYU1284-T (RNA-seq),NYU1284,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173498,NYU1319-N (RNA-seq),NYU1319,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173499,NYU1319-T (RNA-seq),NYU1319,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173500,NYU1321-N (RNA-seq),NYU1321,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173501,NYU1321-T (RNA-seq),NYU1321,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173502,NYU1334-N (RNA-seq),NYU1334,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173503,NYU1334-T (RNA-seq),NYU1334,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173504,NYU1351-N (RNA-seq),NYU1351,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173505,NYU1351-T (RNA-seq),NYU1351,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173506,NYU1355-N (RNA-seq),NYU1355,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173507,NYU1355-T (RNA-seq),NYU1355,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173508,NYU1364-Intra-OPB-T (RNA-seq),NYU1364,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173509,NYU1364-N (RNA-seq),NYU1364,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173510,NYU1368-N (RNA-seq),NYU1368,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173511,NYU1368-T (RNA-seq),NYU1368,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173512,NYU1416-N (RNA-seq),NYU1416,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173513,NYU1416-T (RNA-seq),NYU1416,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173514,NYU1417-N (RNA-seq),NYU1417,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173515,NYU1417-T (RNA-seq),NYU1417,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173516,NYU1428-N (RNA-seq),NYU1428,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173517,NYU1428-T (RNA-seq),NYU1428,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173518,NYU1433-N (RNA-seq),NYU1433,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173519,NYU1433-T (RNA-seq),NYU1433,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173520,NYU1435-N (RNA-seq),NYU1435,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173521,NYU1435-T (RNA-seq),NYU1435,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173522,NYU1443-N (RNA-seq),NYU1443,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173523,NYU1443-T (RNA-seq),NYU1443,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173524,NYU1445-N (RNA-seq),NYU1445,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173525,NYU1445-T (RNA-seq),NYU1445,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173526,NYU1448-N (RNA-seq),NYU1448,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173527,NYU1448-T (RNA-seq),NYU1448,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173528,NYU1487-N (RNA-seq),NYU1487,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173529,NYU1487-T (RNA-seq),NYU1487,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173530,NYU1502-N (RNA-seq),NYU1502,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173531,NYU1502-T (RNA-seq),NYU1502,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173532,NYU1512-N (RNA-seq),NYU1512,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173533,NYU1512-T (RNA-seq),NYU1512,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173534,NYU1551-N (RNA-seq),NYU1551,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173535,NYU1551-T (RNA-seq),NYU1551,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173536,NYU1555-N (RNA-seq),NYU1555,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173537,NYU1555-T (RNA-seq),NYU1555,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173538,NYU1562-N (RNA-seq),NYU1562,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173539,NYU1562-T (RNA-seq),NYU1562,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173540,NYU1595-N (RNA-seq),NYU1595,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173541,NYU1595-T (RNA-seq),NYU1595,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173542,NYU1597-N (RNA-seq),NYU1597,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173543,NYU1597-T (RNA-seq),NYU1597,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173544,NYU1603-N (RNA-seq),NYU1603,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173545,NYU1603-T (RNA-seq),NYU1603,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173546,NYU1609-N (RNA-seq),NYU1609,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173547,NYU1609-T (RNA-seq),NYU1609,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173548,NYU1630-N (RNA-seq),NYU1630,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173549,NYU1630-T (RNA-seq),NYU1630,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173550,NYU1636-N (RNA-seq),NYU1636,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173551,NYU1636-T (RNA-seq),NYU1636,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173552,NYU1678-N (RNA-seq),NYU1678,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173553,NYU1678-T (RNA-seq),NYU1678,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173554,NYU1682-N (RNA-seq),NYU1682,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173555,NYU1682-T (RNA-seq),NYU1682,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173556,NYU1707-N (RNA-seq),NYU1707,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173557,NYU1707-T (RNA-seq),NYU1707,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173558,NYU1738-N (RNA-seq),NYU1738,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173559,NYU1738-T (RNA-seq),NYU1738,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173560,NYU1749-N (RNA-seq),NYU1749,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173561,NYU1749-T (RNA-seq),NYU1749,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173562,NYU175-N (RNA-seq),NYU175,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173563,NYU175-T (RNA-seq),NYU175,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173564,NYU1767-N (RNA-seq),NYU1767,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173565,NYU1767-T (RNA-seq),NYU1767,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173566,NYU1769-N (RNA-seq),NYU1769,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173567,NYU1769-T (RNA-seq),NYU1769,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173568,NYU178-N (RNA-seq),NYU178,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173569,NYU178-T (RNA-seq),NYU178,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173570,NYU1787-N (RNA-seq),NYU1787,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173571,NYU1787-T (RNA-seq),NYU1787,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173572,NYU1795-N (RNA-seq),NYU1795,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173573,NYU1795-T (RNA-seq),NYU1795,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173574,NYU1808-N (RNA-seq),NYU1808,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173575,NYU1808-T (RNA-seq),NYU1808,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173576,NYU1837-N (RNA-seq),NYU1837,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173577,NYU1837-T (RNA-seq),NYU1837,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173578,NYU1845-N (RNA-seq),NYU1845,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173579,NYU1845-T (RNA-seq),NYU1845,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173580,NYU1854-N (RNA-seq),NYU1854,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173581,NYU1854-T (RNA-seq),NYU1854,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173582,NYU1871-N (RNA-seq),NYU1871,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173583,NYU1871-T (RNA-seq),NYU1871,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173584,NYU1873-N (RNA-seq),NYU1873,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173585,NYU1873-T (RNA-seq),NYU1873,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173586,NYU1883-N (RNA-seq),NYU1883,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173587,NYU1883-T (RNA-seq),NYU1883,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173588,NYU1884-N (RNA-seq),NYU1884,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173589,NYU1884-T (RNA-seq),NYU1884,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173590,NYU1891-N (RNA-seq),NYU1891,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173591,NYU1891-T (RNA-seq),NYU1891,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173592,NYU1897-N (RNA-seq),NYU1897,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173593,NYU1897-T (RNA-seq),NYU1897,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173594,NYU1898-N (RNA-seq),NYU1898,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173595,NYU1898-T (RNA-seq),NYU1898,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173596,NYU1900-N (RNA-seq),NYU1900,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173597,NYU1900-T (RNA-seq),NYU1900,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173598,NYU1906-N (RNA-seq),NYU1906,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173599,NYU1906-T (RNA-seq),NYU1906,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173600,NYU1923-N (RNA-seq),NYU1923,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173601,NYU1923-T (RNA-seq),NYU1923,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173602,NYU1932-N (RNA-seq),NYU1932,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173603,NYU1932A-T (RNA-seq),NYU1932,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173604,NYU1940-N (RNA-seq),NYU1940,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173605,NYU1940A-T (RNA-seq),NYU1940,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173606,NYU1949-CH-N (RNA-seq),NYU1949,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173607,NYU1949-CH-T (RNA-seq),NYU1949,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173608,NYU1951-N (RNA-seq),NYU1951,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173609,NYU1951-T (RNA-seq),NYU1951,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173610,NYU1953-N (RNA-seq),NYU1953,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173611,NYU1953-T (RNA-seq),NYU1953,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173612,NYU1967-N (RNA-seq),NYU1967,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173613,NYU1967A-T (RNA-seq),NYU1967,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173614,NYU1970-N (RNA-seq),NYU1970,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173615,NYU1970A-T (RNA-seq),NYU1970,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173616,NYU1982-N (RNA-seq),NYU1982,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173617,NYU1982A-T (RNA-seq),NYU1982,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173618,NYU1986-N (RNA-seq),NYU1986,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173619,NYU1986A-T (RNA-seq),NYU1986,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173620,NYU1997-N (RNA-seq),NYU1997,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173621,NYU1997A-T (RNA-seq),NYU1997,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173622,NYU1999-N (RNA-seq),NYU1999,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173623,NYU1999-T (RNA-seq),NYU1999,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173624,NYU2002-N (RNA-seq),NYU2002,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173625,NYU2002-T (RNA-seq),NYU2002,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173626,NYU2005-N (RNA-seq),NYU2005,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173627,NYU2005A-T (RNA-seq),NYU2005,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173628,NYU20S-N (RNA-seq),NYU20,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173629,NYU20S-T (RNA-seq),NYU20,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173630,NYU252-N (RNA-seq),NYU252,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173631,NYU252-T (RNA-seq),NYU252,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173632,NYU268-N (RNA-seq),NYU268,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173633,NYU268-T (RNA-seq),NYU268,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173634,NYU278-N (RNA-seq),NYU278,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173635,NYU278-T (RNA-seq),NYU278,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173636,NYU279-N (RNA-seq),NYU279,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173637,NYU279-T (RNA-seq),NYU279,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173638,NYU294-N (RNA-seq),NYU294,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173639,NYU294-T (RNA-seq),NYU294,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173640,NYU300-2-T (RNA-seq),NYU300,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173641,NYU300-N (RNA-seq),NYU300,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173642,NYU307-N (RNA-seq),NYU307,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173643,NYU307-T (RNA-seq),NYU307,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173644,NYU318-N (RNA-seq),NYU318,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173645,NYU318-T (RNA-seq),NYU318,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173646,NYU32-N (RNA-seq),NYU32,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173647,NYU32-T (RNA-seq),NYU32,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173648,NYU330-N (RNA-seq),NYU330,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173649,NYU330-T (RNA-seq),NYU330,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173650,NYU346-N (RNA-seq),NYU346,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173651,NYU346-T (RNA-seq),NYU346,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173652,NYU359-N (RNA-seq),NYU359,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173653,NYU359-T (RNA-seq),NYU359,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173654,NYU373-N (RNA-seq),NYU373,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173655,NYU373-T (RNA-seq),NYU373,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173656,NYU454-N (RNA-seq),NYU454,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173657,NYU454-T (RNA-seq),NYU454,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173658,NYU457-N (RNA-seq),NYU457,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173659,NYU457-T (RNA-seq),NYU457,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173660,NYU50-N (RNA-seq),NYU50,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173661,NYU50-T (RNA-seq),NYU50,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173662,NYU502-N (RNA-seq),NYU502,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173663,NYU502-T (RNA-seq),NYU502,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173664,NYU539-N (RNA-seq),NYU539,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173665,NYU539-T (RNA-seq),NYU539,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173666,NYU565-N (RNA-seq),NYU565,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173667,NYU565-T (RNA-seq),NYU565,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173668,NYU608-N (RNA-seq),NYU608,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173669,NYU608-T (RNA-seq),NYU608,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173670,NYU62-N (RNA-seq),NYU62,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173671,NYU62-T (RNA-seq),NYU62,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173672,NYU669-N (RNA-seq),NYU669,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173673,NYU669-T (RNA-seq),NYU669,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173674,NYU675-N (RNA-seq),NYU675,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173675,NYU675-T (RNA-seq),NYU675,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173676,NYU689-N (RNA-seq),NYU689,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173677,NYU689-T (RNA-seq),NYU689,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173678,NYU704-N (RNA-seq),NYU704,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173679,NYU704-T (RNA-seq),NYU704,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173680,NYU706-N (RNA-seq),NYU706,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173681,NYU706-T (RNA-seq),NYU706,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173682,NYU713-N (RNA-seq),NYU713,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173683,NYU713-T (RNA-seq),NYU713,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173684,NYU741-N (RNA-seq),NYU741,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173685,NYU741-T (RNA-seq),NYU741,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173686,NYU779-N (RNA-seq),NYU779,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173687,NYU779-T (RNA-seq),NYU779,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173688,NYU780-N (RNA-seq),NYU780,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173689,NYU780-T (RNA-seq),NYU780,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173690,NYU784-N (RNA-seq),NYU784,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173691,NYU784-T (RNA-seq),NYU784,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173692,NYU822-N (RNA-seq),NYU822,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173693,NYU822-T (RNA-seq),NYU822,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173694,NYU831-N (RNA-seq),NYU831,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173695,NYU831-T (RNA-seq),NYU831,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173696,NYU848-N (RNA-seq),NYU848,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173697,NYU848-T (RNA-seq),NYU848,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173698,NYU867-N (RNA-seq),NYU867,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173699,NYU867-T (RNA-seq),NYU867,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173700,NYU875-N (RNA-seq),NYU875,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173701,NYU875-T (RNA-seq),NYU875,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173702,NYU947-N (RNA-seq),NYU947,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173703,NYU947-T (RNA-seq),NYU947,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173704,NYU955-N (RNA-seq),NYU955,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173705,NYU955-T (RNA-seq),NYU955,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173706,NYU965-N (RNA-seq),NYU965,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173707,NYU965-T (RNA-seq),NYU965,Tumor,Tumor,Tumor,Tumor,TRUE
+GSM7173708,NYU994-N (RNA-seq),NYU994,Lung adjacent normal,Lung adjacent normal,Adjacent non-tumor lung,Adjacent non-tumor lung,TRUE
+GSM7173709,NYU994-T (RNA-seq),NYU994,Tumor,Tumor,Tumor,Tumor,TRUE

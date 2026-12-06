@@ -1,0 +1,3 @@
+study,eligible_source_names,exact_HGNC_symbols,unique_HGNC_alias_or_previous,ambiguous_HGNC_names_excluded,unmapped_HGNC_names_excluded,source_rows_excluded_before_HGNC,duplicate_canonical_symbols_excluded,source_names_in_duplicate_canonical_groups_excluded,unique_unambiguous_approved_HGNC_genes,hgnc_reference_url,hgnc_reference_download_date,shared_unique_unambiguous_HGNC_genes
+GSE75037,19405,17761,1020,14,610,20082,19,39,18742,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt,2026-12-06,13612
+GSE229705,18116,15615,451,4,2046,42475,14,28,16038,https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt,2026-12-06,13612
