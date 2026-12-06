@@ -29,15 +29,15 @@ Keep the GEO source files under data/raw/ and unchanged:
 
 Open each R notebook in CoCalc from the project root and run its cells from top to bottom in this order:
 
-1. Microarray: notebooks/GSE75037_microarray.ipynb
-2. RNA-seq: notebooks/GSE229705_rnaseq.ipynb
-3. Cross-study comparison: notebooks/cross_study_comparison.ipynb
+1. Microarray: [GSE75037_microarray.ipynb](notebooks/GSE75037_microarray.ipynb)
+2. RNA-seq: [GSE229705_rnaseq.ipynb](notebooks/GSE229705_rnaseq.ipynb)
+3. Cross-study comparison: [cross_study_comparison.ipynb](notebooks/cross_study_comparison.ipynb)
 
 The first two notebooks produce the study-level results used by the cross-study notebook. Input and output paths in the notebooks are relative to the project root. Use the packages loaded in each notebook's setup cells.
 
 ## Combined test notebook
 
-[test/code_test_notebook.ipynb](test/code_test_notebook.ipynb) combines the three analyses in order: GSE75037 microarray, GSE229705 RNA-seq, then the cross-study comparison. Start it with a fresh R kernel and run the cells from top to bottom. Each study section writes its tables and figures under `test/results/`; the comparison section reads the study-level results tables created earlier in that same run. This keeps the test outputs separate from the project results under `results/`.
+[test/code_test_notebook.ipynb](test/code_test_notebook.ipynb) combines all three analysis notebooks listed above in "How to run" in order: GSE75037 microarray, GSE229705 RNA-seq, then the cross-study comparison. Start it with a fresh R kernel and run the cells from top to bottom. Each study section writes its tables and figures under `test/results/`; the comparison section reads the study-level results tables created earlier in that same run. This keeps the test outputs separate from the project results under `results/`.
 
 ## Main results
 
