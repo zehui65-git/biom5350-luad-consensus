@@ -71,7 +71,26 @@ The gene-level tables below show the top 10 genes in each set, ranked by the lar
 | GRK5 | -1.630 | 7.47e-41 | Lower in tumors | -1.887 | 2.02e-35 | Lower in tumors |
 | SPTBN1 | -2.057 | 2.89e-35 | Lower in tumors | -1.306 | 6.68e-37 | Lower in tumors |
 
+All 10 genes shown here had lower expression in tumors in both studies. The next table lists the top 10 genes with consistently higher expression in tumors.
+
+### Top 10 same-direction genes with higher expression in tumors
+
+| HGNC symbol | Microarray log2FC | Microarray BH-adjusted p | Microarray direction | RNA-seq log2FC | RNA-seq BH-adjusted p | RNA-seq direction |
+| :-- | --: | --: | :-- | --: | --: | :-- |
+| OCIAD2 | 1.757 | 9.36e-32 | Higher in tumors | 2.345 | 2.50e-38 | Higher in tumors |
+| GCNT3 | 4.924 | 1.97e-30 | Higher in tumors | 4.361 | 2.02e-35 | Higher in tumors |
+| PDIA4 | 1.743 | 1.11e-30 | Higher in tumors | 1.383 | 2.81e-30 | Higher in tumors |
+| NECTIN4 | 2.353 | 1.95e-29 | Higher in tumors | 2.718 | 2.10e-29 | Higher in tumors |
+| SACK1A | 3.353 | 1.20e-29 | Higher in tumors | 4.030 | 8.02e-29 | Higher in tumors |
+| COL10A1 | 3.484 | 1.71e-28 | Higher in tumors | 2.282 | 6.55e-29 | Higher in tumors |
+| TMPRSS4 | 2.981 | 2.73e-28 | Higher in tumors | 4.761 | 3.10e-35 | Higher in tumors |
+| NME1 | 1.493 | 3.38e-28 | Higher in tumors | 2.143 | 3.28e-36 | Higher in tumors |
+| MMP11 | 5.120 | 6.07e-35 | Higher in tumors | 3.875 | 1.69e-27 | Higher in tumors |
+| TIMP1 | 1.547 | 1.03e-27 | Higher in tumors | 1.479 | 3.13e-27 | Higher in tumors |
+
 ### Top 10 opposite-direction significant genes
+
+For each gene, one study shows higher expression in tumors and the other shows lower expression.
 
 | HGNC symbol | Microarray log2FC | Microarray BH-adjusted p | Microarray direction | RNA-seq log2FC | RNA-seq BH-adjusted p | RNA-seq direction |
 | :-- | --: | --: | :-- | --: | --: | :-- |
