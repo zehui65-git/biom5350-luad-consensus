@@ -35,7 +35,7 @@ Open each R notebook in CoCalc from the project root and run its cells from top 
 2. RNA-seq: [GSE229705_rnaseq.ipynb](notebooks/GSE229705_rnaseq.ipynb)
 3. Cross-study comparison: [cross_study_comparison.ipynb](notebooks/cross_study_comparison.ipynb)
 
-The first two notebooks produce the study-level results used by the cross-study notebook. Input and output paths in the notebooks are relative to the project root. Use the packages loaded in each notebook setup cell. In the original cross-study notebook, GO enrichment outputs are saved under `results/tables/final results/` and `results/figures/final results/`; in the combined test notebook, they are saved under `test/results/tables/` and `test/results/figures/`.
+The first two notebooks produce the study-level results used by the cross-study notebook. Input and output paths in the notebooks are relative to the project root. Use the packages loaded in each notebook setup cell. 
 
 ## Combined test notebook
 
@@ -142,4 +142,4 @@ The consensus requires BH-adjusted p &lt; 0.05 in each study and log2 fold chang
 
 - **What I verified myself:** I ran all the notebooks and reviewed the fold-change scatterplot. I checked the top-ten ranking because all ten labeled genes fell in the lower-left corner. All ten had negative log2 fold changes in both studies, meaning their expression was lower in tumors than in adjacent lung.
 - **What I tested by rerunning:** I ran every cell in the combined notebook and got the same results as in the original analysis: 6,934 genes significant in both studies in two tables. Of those genes, 5,315 changed in the same direction, and 1,619 changed in opposite directions.
-- **What I took on faith:** I relied on the original researchers’ patient IDs and tissue labels to pair each tumor with the right adjacent sample. I also used the normalized RNA-seq counts supplied by the study and the published gene annotations.
+- **What I took on faith:** I relied on the original researchers’ patient IDs and tissue labels to pair each tumor with the right adjacent sample. I also used the study's normalized RNA-seq counts and the published gene annotations.
