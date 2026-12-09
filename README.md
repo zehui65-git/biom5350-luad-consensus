@@ -25,6 +25,8 @@ Keep the GEO source files under data/raw/ and unchanged:
 - data/raw/GSE229705_counts-raw.csv.gz - raw RNA-seq counts used for count validation and library-size QC.
 - data/raw/GSE229705_counts-normalized.csv.gz - normalized RNA-seq counts used in the final limma model.
 
+**Running from the beginning:** The notebooks read the input files from `P00_Final_Project/LUAD/data/raw/`. If the required files are already there, you can run the notebooks directly. Otherwise, download them from `P00_Final_Project_Data/data/raw/` and place them in `P00_Final_Project/LUAD/data/raw/` before running the notebooks.
+
 ## How to run
 
 Open each R notebook in CoCalc from the project root and run its cells from top to bottom in this order:
@@ -33,7 +35,7 @@ Open each R notebook in CoCalc from the project root and run its cells from top 
 2. RNA-seq: [GSE229705_rnaseq.ipynb](notebooks/GSE229705_rnaseq.ipynb)
 3. Cross-study comparison: [cross_study_comparison.ipynb](notebooks/cross_study_comparison.ipynb)
 
-The first two notebooks produce the study-level results used by the cross-study notebook. Input and output paths in the notebooks are relative to the project root. Use the packages loaded in each notebook's setup cells.
+The first two notebooks produce the study-level results used by the cross-study notebook. Input and output paths in the notebooks are relative to the project root. Use the packages loaded in each notebook setup cell. In the original cross-study notebook, GO enrichment outputs are saved under `results/tables/final results/` and `results/figures/final results/`; in the combined test notebook, they are saved under `test/results/tables/` and `test/results/figures/`.
 
 ## Combined test notebook
 
@@ -104,6 +106,22 @@ For each gene, one study shows higher expression in tumors and the other shows l
 | LRRFIP1 | 1.568 | 2.07e-13 | Higher in tumors | -0.405 | 7.29e-14 | Lower in tumors |
 | MRPL34 | -0.725 | 1.18e-18 | Lower in tumors | 0.575 | 3.10e-13 | Higher in tumors |
 | DMD | 0.339 | 3.65e-13 | Higher in tumors | -0.748 | 4.84e-13 | Lower in tumors |
+
+### GO Biological Process enrichment
+
+GO over-representation was run with `clusterProfiler::enrichGO()` and human `org.Hs.eg.db` annotations for the same-direction significant genes, using all shared genes tested in both studies as the background. Genes were counted as usable when they had at least one GO Biological Process annotation. The table reports the input and usable counts; the plot shows up to the 10 most significant terms per group with BH-adjusted p < 0.05. Its term selection and point count were checked against the saved tables.
+
+| Direction in both studies | Input genes | GO BP-usable genes | Significant GO BP terms (BH-adjusted p < 0.05) |
+| :-- | --: | --: | --: |
+| Higher in tumors | 2,703 | 2,486 | 120 |
+| Lower in tumors | 2,612 | 2,403 | 1,020 |
+| Shared tested background | 13,612 | 12,398 | — |
+
+The higher-in-tumor set was enriched for terms related to mitochondrial translation and gene expression, chromosome segregation, and ribosome/RNA processing. The lower-in-tumor set was enriched for angiogenesis, vascular and circulatory processes, endothelial development, and cell-substrate adhesion. These are GO annotation enrichments among the selected genes, not evidence that those processes are causal.
+
+- [GO BP results for genes higher in tumors](results/tables/final%20results/go_bp_higher_in_tumors.csv)
+- [GO BP results for genes lower in tumors](results/tables/final%20results/go_bp_lower_in_tumors.csv)
+- [Side-by-side GO BP dot plot](results/figures/final%20results/go_bp_enrichment_side_by_side.png)
 
 The consensus requires BH-adjusted p &lt; 0.05 in each study and log2 fold changes with the same sign. Final cross-study tables are collected in [results/tables/final results/](results/tables/final%20results/), and the comparison plot is in [results/figures/final results/](results/figures/final%20results/). The same final results are also summarized in test/results/.
 
